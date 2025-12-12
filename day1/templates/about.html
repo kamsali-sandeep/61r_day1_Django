@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Professional Home Page</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0f1424;
+            color: #fff;
+            overflow-x: hidden;
+        }
+
+        /* NAVBAR */
+        nav {
+            width: 100%;
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            font-size: 18px;
+            color: #e2e6f3;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #4bc9ff;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 650px;
+            opacity: 0.8;
+        }
+
+        /* 3D SPHERE ANIMATION */
+        .sphere {
+            width: 350px;
+            height: 350px;
+            background: radial-gradient(circle, #4bc9ff, #1b354f);
+            border-radius: 50%;
+            box-shadow: 0 0 80px rgba(75, 201, 255, 0.6);
+            position: absolute;
+            top: 55%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            animation: float 5s infinite ease-in-out;
+            opacity: 0.2;
+        }
+
+        @keyframes float {
+            0% { transform: translate(-50%, -50%) translateY(0px); }
+            50% { transform: translate(-50%, -50%) translateY(-30px); }
+            100% { transform: translate(-50%, -50%) translateY(0px); }
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">MyWebsite</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <div class="hero" id="home">
+        <div class="sphere"></div>
+        <h1>Welcome to a Modern 3D Experience</h1>
+        <p>A clean, professional, and visually appealing homepage designed with smooth animation and clarity.</p>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" style="padding: 120px 20px; text-align: center; background: #0f1424; border-top: 1px solid rgba(255,255,255,0.1);">
+        <h2 style="font-size: 42px; margin-bottom: 20px; font-weight: 700;">About Us</h2>
+        <p style="font-size: 18px; opacity: 0.8; max-width: 700px; margin: 0 auto 40px; line-height: 1.7;">
+            We are a modern, creative, and professional team dedicated to delivering high‑quality web experiences. Our focus is on clean UI design, smooth animations, and user‑friendly interfaces that offer clarity and impact.
+        </p>
+
+        <div style="max-width: 900px; margin: auto; display: flex; flex-wrap: wrap; justify-content: center; gap: 30px;">
+            <div style="background:#1c2238; padding: 25px; border-radius: 12px; width: 260px; text-align:center; box-shadow:0 0 20px rgba(0,0,0,0.3);">
+                <h3 style="font-size: 24px; margin-bottom: 10px; font-weight:600;">Our Mission</h3>
+                <p style="font-size:15px; opacity:0.8;">To craft beautiful and functional digital products with innovation and precision.</p>
+            </div>
+            <div style="background:#1c2238; padding: 25px; border-radius: 12px; width: 260px; text-align:center; box-shadow:0 0 20px rgba(0,0,0,0.3);">
+                <h3 style="font-size: 24px; margin-bottom: 10px; font-weight:600;">Our Vision</h3>
+                <p style="font-size:15px; opacity:0.8;">To become a leading creator of modern, minimalistic, and engaging web interfaces.</p>
+            </div>
+            <div style="background:#1c2238; padding: 25px; border-radius: 12px; width: 260px; text-align:center; box-shadow:0 0 20px rgba(0,0,0,0.3);">
+                <h3 style="font-size: 24px; margin-bottom: 10px; font-weight:600;">Our Values</h3>
+                <p style="font-size:15px; opacity:0.8;">Creativity, clarity, professionalism, and high‑quality output in every project.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" style="padding: 120px 20px; text-align: center; background: #10182f; border-top: 1px solid rgba(255,255,255,0.1);">
+        <h2 style="font-size: 42px; margin-bottom: 20px; font-weight: 700;">Contact Us</h2>
+        <p style="font-size: 18px; opacity: 0.8; max-width: 600px; margin: 0 auto 40px;">
+            Feel free to reach out to us for any queries or collaborations.
+        </p>
+
+        <form style="max-width: 500px; margin: auto; display: flex; flex-direction: column; gap: 20px;">
+            <input type="text" placeholder="Your Name" required style="padding: 14px; border-radius: 8px; border: none; background:#1c2238; color:#fff; font-size:16px;">
+
+            <input type="email" placeholder="Your Email" required style="padding: 14px; border-radius: 8px; border: none; background:#1c2238; color:#fff; font-size:16px;">
+
+            <textarea placeholder="Your Message" rows="5" required style="padding: 14px; border-radius: 8px; border: none; background:#1c2238; color:#fff; font-size:16px;"></textarea>
+
+            <button type="submit" style="padding: 15px; background:#4bc9ff; border:none; border-radius: 8px; color:#000; font-size:18px; font-weight:600; cursor:pointer; transition:0.3s;">
+                Send Message
+            </button>
+        </form>
+    </section>
+
+</body>
+</html>
+
